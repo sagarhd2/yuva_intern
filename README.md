@@ -42,3 +42,35 @@ Today, I started my cybersecurity internship by learning about two common cybers
 
 ---
 Learning cybersecurity one day at a time! 
+
+## Day 2 – Ransomware, Password Attacks and Social Engineering
+
+### Topics Covered
+
+**1. Ransomware**
+- Learned about ransomware and how it affects systems.
+- Studied crypto ransomware, locker ransomware and double extortion.
+- Learned about the WannaCry ransomware incident.
+- Understood the importance of backups and security updates.
+
+**2. Password Attacks**
+- Studied brute-force, dictionary attacks and credential stuffing.
+- Learned about password spraying and keylogging.
+- Understood the importance of strong passwords and MFA.
+
+**3. Social Engineering**
+- Learned how attackers manipulate human behaviour.
+- Studied phishing, spear phishing, vishing and smishing.
+- Understood pretexting, baiting and tailgating.
+- Learned methods to identify and prevent social engineering.
+
+### Key Learnings
+- Importance of data backups.
+- Importance of strong passwords and MFA.
+- Identifying suspicious communication.
+- Improving cybersecurity awareness.
+
+**Week:** 1  
+**Day:** 2  
+**Status:** Completed
+
