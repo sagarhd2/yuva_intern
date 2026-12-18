@@ -74,3 +74,39 @@ Learning cybersecurity one day at a time!
 **Day:** 2  
 **Status:** Completed
 
+## Day 3 – Phishing Email and SMS Analysis
+
+### Task: Collect and Analyse 3 Phishing Examples
+
+**Example 1: Fake Bank Verification Email**
+- Studied a fake bank account deactivation email.
+- Identified suspicious sender details and urgent language.
+- Learned how fake verification links are used.
+
+**Example 2: Fake Electricity Bill SMS**
+- Studied an electricity bill payment scam.
+- Identified urgency and unexpected payment requests.
+- Learned about SMS phishing (Smishing).
+
+**Example 3: Fake Income Tax Refund SMS**
+- Studied a fake income tax refund notification.
+- Identified shortened URLs and financial information requests.
+- Understood government impersonation scams.
+
+### Key Learnings
+- Identifying suspicious email addresses.
+- Recognizing fake payment notifications.
+- Understanding phishing and smishing.
+- Identifying suspicious URLs.
+- Learning phishing prevention methods.
+
+### References
+1. CERT-In – https://www.cert-in.org.in/
+2. CyberDost – https://t.me/cyberdosti4c
+3. Google Phishing Quiz – https://phishingquiz.withgoogle.com/
+
+**Week:** 1
+**Day:** 3
+**Status:** Completed
+
+
